@@ -27,7 +27,7 @@ phe component build -arch x32 $(. ./package.conf; echo $COMPONENTS_x32)   # Qt +
 bash recipes/sis.sh                            # $PHOREPOC_BUILD/sis/orbit-ui-x32.sis
 ```
 
-`recipes/prebuild.sh` runs core's `os/tools/phorepoc-s4/` (the S^4 configure scripts, ported from the private tree, not yet run end to end in CI) after Qt 4.8 is built.
+`recipes/prebuild.sh` runs core's `os/tools/phorepoc-s4/` (the S^4 configure scripts) after Qt 4.8 is built; the release workflow runs it end to end.
 
 ## License
 
